@@ -40,7 +40,7 @@ const FILMS = [
     ratio: "16/9"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-16.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-16.mp4",
     title: "Film 05",
     category: "Commercial Film",
     orientation: "portrait",
@@ -61,7 +61,7 @@ const FILMS = [
     ratio: "16/9"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-08.mp4",
+    src: "https://lyltlzywpyeklrdd.public.blob.vercel-storage.com/film-08.mp4",
     title: "Film 08",
     category: "Cinematic Film",
     orientation: "landscape",
@@ -75,35 +75,35 @@ const FILMS = [
     ratio: "9/16"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-11.mp4",
+    src: "https://lyltlzywpyeklrdd.public.blob.vercel-storage.com/film-11.mp4",
     title: "Film 10",
     category: "Digital Campaign",
     orientation: "landscape",
     ratio: "16/9"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-12.mp4",
+    src: "https://lyltlzywpyeklrdd.public.blob.vercel-storage.com/film-12.mp4",
     title: "Film 11",
     category: "Fashion & Lifestyle",
     orientation: "landscape",
     ratio: "16/9"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-13.mp4",
+    src: "https://lyltlzywpyeklrdd.public.blob.vercel-storage.com/film-13.mp4",
     title: "Film 12",
     category: "Documentary Craft",
     orientation: "landscape",
     ratio: "4/3"
   },
   {
-    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-14.mov",
+    src: "https://lyltlzywpyeklrdd.public.blob.vercel-storage.com/film-14.mov",
     title: "Film 13",
     category: "Visual Campaign",
     orientation: "landscape",
     ratio: "16/9"
   },
   {
-    src: "assets/videos/film-15.mp4",
+    src: "https://lyltlzywpyeklrdd.public.blob.vercel-storage.com/film-15.mp4",
     title: "Film 14",
     category: "Brand Anthem",
     orientation: "landscape",
