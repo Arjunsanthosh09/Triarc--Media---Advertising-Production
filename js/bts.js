@@ -13,28 +13,28 @@
  */
 const BTS = [
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/bts-1.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/bts-1.mp4",
     poster: "assets/posters/bts-1.jpg",
     title: "BTS videos",
     subtitle: "On-set documentary footage",
     note: "Behind-the-scenes moments from previous projects."
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/bts-2.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/bts-2.mp4",
     poster: "assets/posters/bts-2.jpg",
     title: "Camera & lighting",
     subtitle: "Technical visual craft",
     note: "Camera and lighting setups that shape every frame."
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/bts-3.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/bts-3.mp4",
     poster: "assets/posters/bts-3.jpg",
     title: "Shooting sequences",
     subtitle: "Live action scene work",
     note: "Shooting sequences as they unfold on set."
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/bts-4.MOV",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/bts-4.MOV",
     poster: "assets/posters/bts-4.jpg",
     title: "Direction & production",
     subtitle: "Guiding creative vision",
