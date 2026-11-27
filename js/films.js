@@ -12,28 +12,28 @@
  */
 const FILMS = [
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-09.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-09.mp4",
     title: "Film 01",
     category: "Commercial Spot",
     orientation: "landscape",
     ratio: "16/9"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-02.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-02.mp4",
     title: "Film 02",
     category: "Brand Story",
     orientation: "landscape",
     ratio: "16/9"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-03.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-03.mp4",
     title: "Film 03",
     category: "Digital Campaign",
     orientation: "landscape",
     ratio: "16/9"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-04.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-04.mp4",
     title: "Film 04",
     category: "Commercial Production",
     orientation: "landscape",
@@ -47,14 +47,14 @@ const FILMS = [
     ratio: "9/16"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-05.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-05.mp4",
     title: "Film 06",
     category: "Fashion Reel",
     orientation: "portrait",
     ratio: "9/16"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-06.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-06.mp4",
     title: "Film 07",
     category: "Brand Identity",
     orientation: "landscape",
@@ -68,7 +68,7 @@ const FILMS = [
     ratio: "16/9"
   },
   {
-    src: "https://f5xfwbzq6hem9ido.public.blob.vercel-storage.com/film-01.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-01.mp4",
     title: "Film 09",
     category: "Advertising Film",
     orientation: "portrait",
@@ -96,7 +96,7 @@ const FILMS = [
     ratio: "4/3"
   },
   {
-    src: "assets/videos/film-14.mp4",
+    src: "https://pvhwni12j2lpvz5u.public.blob.vercel-storage.com/film-14.mov",
     title: "Film 13",
     category: "Visual Campaign",
     orientation: "landscape",
