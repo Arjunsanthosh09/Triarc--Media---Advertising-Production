@@ -1,0 +1,6 @@
+ .pwa-install { background: #8B0D1A; color: #F5F2ED; border: 1px solid #b3122a; border-radius: 3px; min-height: 44px; padding: .8rem 1.4rem; font: inherit; cursor: pointer; touch-action: manipulation; pointer-events: auto; }
+.pwa-install[hidden] { display: none !important; }
+#pwa-help { position: fixed; inset: 0; margin: auto; width: min(90vw, 440px); max-height: 85vh; overflow: auto; padding: 24px; background: #111010; color: #F5F2ED; border: 1px solid #8B0D1A; border-radius: 12px; }
+#pwa-help h2 { font-size: 2rem; }
+#pwa-help p { margin: 16px 0; }
+#pwa-help::backdrop { background: rgba(0,0,0,.75); }
